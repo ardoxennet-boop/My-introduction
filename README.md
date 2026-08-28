@@ -1,4 +1,4 @@
-# om
+# intro
 
 A single-page personal site. Monochrome, textured, built to scroll through slowly rather than skim.
 
